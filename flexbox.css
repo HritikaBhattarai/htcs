@@ -1,0 +1,96 @@
+body{
+    padding-bottom: 1000px;
+
+}
+.container{
+    display: flex;
+}
+
+.first{
+background-color: lightblue;
+width: 100px;
+}
+
+.second{
+background-color: pink;
+}
+
+.container1{
+    margin-top: 12px;
+    display: flex;
+}
+
+.firs{
+background-color: lightblue;
+width: 100px;
+}
+
+.secon{
+background-color: pink;
+}
+
+.container2{
+    margin-top: 12px;
+    display: flex;
+}
+.fir{
+background-color: lightblue;
+width: 100px;
+}
+
+.seco{
+background-color: pink;
+flex: 1;
+}
+.third{
+    background-color: lightblue;
+    flex: 2;
+}
+.container3{
+    margin-top: 12px;
+    display: flex;
+    height: 70px;
+    border-color: gray;
+    border-width: 1px;
+    border-style: solid;
+    justify-content: space-between;
+}
+
+.fi{
+background-color: pink;
+width: 100px;
+}
+
+.sec{
+background-color: lightblue;
+width: 100px;
+}
+.thir{
+    background-color: lightblue;
+  width: 100px;
+}
+
+.container4{
+    margin-top: 12px;
+    display: flex;
+    height: 70px;
+    border-color: gray;
+    border-width: 1px;
+    border-style: solid;
+    justify-content: space-between;
+   align-items:center ;
+}
+
+.f{
+background-color: pink;
+width: 100px;
+}
+
+.se{
+background-color: lightblue;
+width: 100px;
+}
+.thi{
+ background-color: lightblue;
+  width: 100px;
+}
