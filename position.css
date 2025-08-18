@@ -1,0 +1,53 @@
+body{
+    height: 3000px;
+    padding-top: 60px;
+    padding-left: 80px;
+
+}
+
+.header{
+    position: fixed;
+    height: 50px;
+    top: 0;
+    left: 0;
+    right: 0;
+    background-color: black;
+    color: white;
+    
+}
+
+.first{
+background-color: lightblue;
+width: 200px;
+height: 200px;
+}
+
+.second{    
+background-color: pink;
+width: 200px;
+height: 200px;
+position: relative;
+}
+
+ .sidebar{
+    background-color: green;
+    color: white;
+    position: fixed;
+    top: 50px;
+    left: 0;
+    bottom: 0px;
+    width: 72px;
+ }
+ .x{
+    background-color: red;
+    position: absolute;
+    top:0;
+    right: 5px;
+ }
+ .absolute{
+    background-color: black;
+    color: white;
+    position: absolute;
+    right: 10px;
+    bottom: 10px;
+ }
