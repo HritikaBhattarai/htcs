@@ -6,6 +6,9 @@ margin-bottom: 0px;
 body{
     margin: 0;
     padding-top: 80px;
+    padding-left: 100px;
+    padding-right: 24px;
+    background-color: (248, 248, 248);
 }
 
 .thumbnail{
@@ -13,7 +16,8 @@ body{
 }
 
 .thumbnail-row{
-    margin-bottom: 10px;
+    margin-bottom: 8px;
+    position: relative;
 }
 
 .video-title{
@@ -21,7 +25,7 @@ body{
     font-size: 14px;
     font-weight: 700;
     line-height: 20px;
-    margin-bottom: 12px;
+    margin-bottom: 10px;
 }
 .video-author, .video-stats{
      font-size: 12px;
@@ -31,7 +35,7 @@ body{
     margin-bottom: 4px;
 }
 .profile-picture{
-    width: 40px; 
+    width: 35px; 
     border-radius: 50px;
 }
 .video-info-grid{
@@ -44,3 +48,33 @@ body{
     column-gap: 16px;
     row-gap: 40px;
 }
+
+@media (max-width: 750px) {
+    .video-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+@media (min-width: 751px)  and (max-width: 999px){
+    .video-grid {
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+}
+@media (min-width: 1000px){
+    .video-grid {
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+    }
+}
+
+.video-time{
+    position: absolute;
+    background-color: black;
+    color: white;
+    right: 8px;
+    bottom: 5px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12px;
+    font-weight: 500;
+    padding: 4px;
+    border-radius: 2px;
+}
+
